@@ -2,7 +2,7 @@
 
 set -eux
 
-npm config set '//registry.npmjs.org/:_authToken' "$NPM_TOKEN"
+# Trusted Publishing (OIDC) handles registry auth; no token is configured here.
 
 yarn build
 cd dist
@@ -58,4 +58,4 @@ else
 fi
 
 # Publish with the appropriate tag
-yarn publish --tag "$TAG"
+npm publish --provenance --access public --tag "$TAG"
