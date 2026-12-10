@@ -23,7 +23,7 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
-          node-version: '24'
+          node-version: 26
 
       - name: Ensure npm supports Trusted Publishing
         run: npm i -g npm@^11
